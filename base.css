@@ -1,0 +1,23 @@
+body {
+    background-color: lightskyblue;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+}
+p {
+    color:black;
+}
+
+header {
+    text-align: center;
+}
+/* Class selector */
+.section {
+    margin: 20px;
+    padding: 10px;
+    border: 1px solid black;
+}
+
+/* Group selector */
+h1,h2,h3,h4 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}

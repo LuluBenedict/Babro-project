@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Lulu Benedict</h1>
-<h3 align="center">Aspiring Web Developer | Student at Babro Hostel Project</h3>
+<h3 align="center">Aspiring Web Developer</h3>
 
 <p align="center">
  ![Profile Views](https://komarev.com/ghpvc/?username=LuluBenedict&label=Profile%20Views&color=blue&style=flat)
@@ -18,17 +18,16 @@ const lulu = {
 
 ---
 
-🛠️ Tech Stack
+### 🛠️ Tech Stack
 
-*Languages*
-!https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white
-!https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white
+**Languages**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-*Tools & Platforms*
-!https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white
-!https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white
-!https://img.shields.io/badge/VS%20Code-?style=for-the-badge&logo=visual%20studio%20code&logoColor=white
-
+**Tools & Platforms**
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-0078d4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
 ---
 
 📌 Featured Project: Babro-Project
@@ -49,7 +48,7 @@ git clone https://github.com/LuluBenedict/Babro-project.git
 
 📊 GitHub Stats
 <p align="center">
- !https://github-readme-stats.vercel.app/api?username=LuluBenedict&show_icons=true&theme=radical
+ ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=LuluBenedict&show_icons=true&theme=radical)
 </p>
 
 ---
